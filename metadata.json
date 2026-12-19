@@ -1,0 +1,6 @@
+{
+  "name": "FORENSICQUERY",
+  "description": "Digital evidence intelligence platform for searching investigation documents, retrieving cited passages, detecting timeline conflicts, and exploring cross-document relationships.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
